@@ -1,0 +1,24 @@
+# Large binary files that exceed GitHub size limits
+*.jar
+*.zip
+*.tar.gz
+*.7z
+*.rar
+
+# Tool-specific large files
+jadx-1.5.3/lib/*.jar
+jd-gui/*.jar
+dex-tools/dex-tools-v2.4/lib/*.jar
+apktool/*.jar
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Output directories
+output/
+build/
+dist/
+target/
